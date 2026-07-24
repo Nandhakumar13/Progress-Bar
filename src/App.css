@@ -1,0 +1,32 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #444;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+.outer{
+  width: 230px;
+  height: 20px;
+  border:1px solid aqua;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.inner{
+  height: 100%;
+  width: 100%;
+  background-color: aqua;
+  padding: 2px;
+  border-radius: inherit;
+  text-align: center;
+  transition: transform 1s ease;
+  will-change: transform;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+}
